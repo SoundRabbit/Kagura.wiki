@@ -1,1 +1,1 @@
-[Home](https://github.com/SoundRabbit/Kagura/wiki)
+[[home]]
